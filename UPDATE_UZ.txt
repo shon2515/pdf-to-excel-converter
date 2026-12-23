@@ -1,0 +1,12 @@
+1. VS Code terminalida Ctrl+C bosing (Streamlitni to'xtatish).
+2. ZIP ichidagi fayllarni C:\AI_Projects\PDF_To_Excel_Converter papkasiga ko'chiring.
+   Replace / overwrite ni tanlang. .venv papkasiga tegmang.
+   aligned.py yangi fayl bo'lib, app.py va converter.py bilan bir joyda turishi kerak.
+3. Terminalda:
+   python -m unittest -v test_converter.py
+   python -m streamlit run app.py
+4. Try sample PDF > Borderless stock report > Automatic.
+5. Asl PDF ni Upload your PDF orqali yuklab, Automatic > Extract tables.
+6. Jadvalni PDF bilan solishtiring. Zarur bo'lsa kataklarni tahrir qiling
+   va Apply table corrections ni bosing. Unassigned source text ni ham tekshiring.
+7. Download Excel workbook orqali yuklab oling.
