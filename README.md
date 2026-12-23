@@ -1,34 +1,55 @@
-# Smart PDF to Excel Converter
+# Smart PDF to Excel Converter 📄
 
-Extract structured data from text-based PDFs, review and correct the results, then export an Excel workbook.
+Turn PDF tables into editable Excel spreadsheets without
+the hassle of manual data entry.
+
+A Python-based web application built to simplify document
+processing and automate structured data extraction.
+
+## Live Demo
+
+[🚀 Try the Application](https://pdf-to-excel-converter-gjfhtocttooch8fzgilfjy.streamlit.app/)
 
 ## Features
 
-- Automatic detection: ruled tables first, then borderless tables on pages with no ruled detections
-- Whole-word alignment for regular borderless tables, avoiding fixed cuts through product names
-- Two original sample PDFs, page-range selection and page-level extraction status
-- Editable table preview with explicit Apply table corrections
-- Unassigned text review and an Excel audit sheet for borderless extraction
-- Formatted Excel workbooks with separate sheets, optional header filters and conservative numeric conversion
+- Automatic table detection
+- Ruled and borderless table extraction
+- Multi-page PDF processing
+- Interactive and editable data preview
+- Extraction review and validation
+- Formatted Excel workbook export
+- Built-in sample PDF documents
 
-## Run locally
+## How It Works
+
+1. Upload a PDF or try a sample document.
+2. Extract tables automatically.
+3. Review and correct the extracted data.
+4. Download the Excel workbook.
+
+## Tech Stack
+
+Python · Streamlit · Pandas · PDFPlumber · XlsxWriter · ReportLab
+
+## Run Locally
 
 ```bash
-python -m pip install -r requirements.txt
-python -m unittest -v test_converter.py
-python -m streamlit run app.py
+git clone https://github.com/shon2515/pdf-to-excel-converter.git
+cd pdf-to-excel-converter
+pip install -r requirements.txt
+streamlit run app.py
 ```
 
-## Scope
+## Limitations
 
-V1 supports selectable-text PDFs up to 25 MB and 100 pages.
-Regular, single-line, consistently aligned borderless tables work best with the new method.
-It requires at least three consecutive aligned populated rows; sparse rows, wrapped cells,
-mixed layouts, and complex tables may be missed or split into separate tables.
-Unassigned lines are not automatically classified as data; review them against the original PDF.
-The automatic mode does not search for borderless tables on a page where ruled tables are detected.
-OCR and password-protected PDF files are not supported.
-Do not treat detection as a guarantee of accuracy or completeness.
-No external AI or OCR service is used.
+Designed for structured, text-based PDFs up to 25 MB
+and 100 pages. Complex layouts may require manual review.
+Scanned and password-protected PDFs are not supported.
 
-Python · Streamlit · pdfplumber · Pandas · XlsxWriter · ReportLab
+## Author
+
+**Shakhzod Boymatov**
+
+AI Research Engineer | Machine Learning | Python Automation
+
+[GitHub Profile](https://github.com/shon2515)
